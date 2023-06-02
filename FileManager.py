@@ -24,7 +24,6 @@ from .commands.find_in_files import FmFindInFilesCommand
 from .commands.move import FmMoveCommand
 from .commands.open_all import FmOpenAllCommand
 from .commands.open_in_browser import FmOpenInBrowserCommand
-from .commands.open_in_explorer import FmOpenInExplorerCommand
 from .commands.open_terminal import FmOpenTerminalCommand
 from .commands.rename import FmRenameCommand, FmRenamePathCommand
 

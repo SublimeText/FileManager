@@ -108,24 +108,6 @@
         "caption": "-"
     },
     {
-        "caption": "Open in Explorer",
-        "command": "fm_open_in_explorer",
-        "mnemonic": "O",
-        "args": {
-            "visible_on_platforms": ["windows", "linux"],
-            "paths": []
-        }
-    },
-    {
-        "caption": "Open in Finder",
-        "command": "fm_open_in_explorer",
-        "mnemonic": "O",
-        "args": {
-            "visible_on_platforms": ["osx"],
-            "paths": []
-        }
-    },
-    {
         "mnemonic": "T",
         "caption": "Open Terminal Here",
         "command": "fm_open_terminal",

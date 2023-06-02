@@ -358,13 +358,6 @@ If it does, doesn't and you have a solution, or needs improvement, please let me
     If none of these works for you, and you don't know how to configure this, you can always use
     Will Bond's package [Terminal][] and [hide this option (open terminal here)](references/settings.md)
 
-## Open In Explorer
-
-Command: `fm_open_in_explorer`
-
-This command simply opens the selected item(s) in your file explorer (or finder if you're on mac).
-It'll open the current file if it's run from the command palette.
-
 [new-issue]: https://github.com/math2001/FileManager/issues/new
 [contribution-guide]: https://github.com/math2001/FileManager#contributing
 [Terminal]: https://packagecontrol.io/packages/Terminal
