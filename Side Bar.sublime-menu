@@ -56,14 +56,6 @@
         }
     },
     {
-        "caption": "Delete…",
-        "command": "fm_delete",
-        "mnemonic": "e",
-        "args": {
-            "paths": []
-        }
-    },
-    {
         "caption": "-"
     },
     {
