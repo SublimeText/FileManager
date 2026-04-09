@@ -108,14 +108,6 @@
         "caption": "-"
     },
     {
-        "mnemonic": "T",
-        "caption": "Open Terminal Here",
-        "command": "fm_open_terminal",
-        "args": {
-            "paths": []
-        }
-    },
-    {
         "caption": "Open in Browser",
         "mnemonic": "B",
         "command": "fm_open_in_browser",
