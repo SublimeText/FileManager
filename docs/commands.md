@@ -80,11 +80,22 @@ Note: To create an empty folder, append `/` at the end of name. Otherwise, it wi
 for folder - `folder/`  
 for file   - `file.py` or `folder/file.py`  
 
-### With a shortcut `alt+n`
+### From the command palette or a key binding
 
 ![FileManager::create from shortcut](/imgs/relative.gif)
 
-When you use a shortcut, the plugin does not explicitly know from where you want to create. Here's
+Run `File Manager: New File` from the command palette. FileManager doesn't set up any key bindings,
+but you can bind the command yourself: run `Preferences: File Manager Key Bindings` and add, for
+example:
+
+```json
+{
+    "keys": ["alt+n"],
+    "command": "fm_create"
+}
+```
+
+When you create this way, the plugin does not explicitly know from where you want to create. Here's
 how it **guesses**:
 
 1. If there is some folders open in Sublime Text, it will create from the top one

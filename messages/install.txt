@@ -23,8 +23,10 @@ GitHub's wiki really get 100% of FileManager.
 Quick Start Tips:
 ~~~~~~~~~~~~~~~~~
 
-- When you're creating something (pressed alt+n for example), if your path ends
-up with a '/', it'll create a folder instead of a file.
+- FileManager doesn't set up any key bindings. Add your own with
+'Preferences: File Manager Key Bindings' from the command palette.
+- When you're creating something ('File Manager: New File' for example), if
+your path ends up with a '/', it'll create a folder instead of a file.
 - Try to create a folder that already exists ;)
 - Have a quick look in here: 'Preferences → Packages Settings → FileManager'
 

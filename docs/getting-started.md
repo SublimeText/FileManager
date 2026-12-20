@@ -38,9 +38,21 @@ Here's a few tips that should get you started:
 
 ### Create
 
-Press <kbd>alt+n</kbd> to create a file relative to the current opened folder, or, if there is
-none, the current view, or finally `C:/Users/<your username>` (`~` for the purists) if no view's
-open
+Run `File Manager: New File` from the command palette to create a file relative to the current
+opened folder, or, if there is none, the current view, or finally `C:/Users/<your username>` (`~`
+for the purists) if no view's open.
+
+FileManager doesn't set up any key bindings. To create files with a shortcut, run
+`Preferences: File Manager Key Bindings` and add one, for example:
+
+```json
+{
+    "keys": ["alt+n"],
+    "command": "fm_create"
+}
+```
+
+The examples below assume you've bound <kbd>alt+n</kbd> this way.
 
 ### Use the auto completion
 
