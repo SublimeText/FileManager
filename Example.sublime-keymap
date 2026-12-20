@@ -1,6 +1,6 @@
 [
-    // {
-    //     "keys": ["alt+n"],
-    //     "command": "fm_create",
-    // }
+    {
+        "keys": ["alt+n"],
+        "command": "fm_create"
+    }
 ]
