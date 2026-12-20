@@ -16,9 +16,11 @@ class FmDeleteCommand(FmWindowCommand):
             paths_to_display = [
                 [
                     "Confirm",
-                    "Send {0} items to trash".format(len(self.paths))
-                    if len(self.paths) > 1
-                    else "Send item to trash",
+                    (
+                        "Send {0} items to trash".format(len(self.paths))
+                        if len(self.paths) > 1
+                        else "Send item to trash"
+                    ),
                 ],
                 [
                     "Cancel All",

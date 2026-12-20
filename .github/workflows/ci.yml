@@ -6,11 +6,11 @@ jobs:
 
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v1
+    - uses: actions/checkout@v7
     - name: Set up Python
-      uses: actions/setup-python@v1
+      uses: actions/setup-python@v7
       with:
-        python-version: 3.7
+        python-version: 3.14
     - name: Install black
       run: pip install black
     - name: Check formating
