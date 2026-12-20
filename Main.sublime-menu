@@ -7,11 +7,25 @@
                 "children": [
                     {
                         "caption": "FileManager",
-                        "command": "edit_settings",
-                        "args": {
-                            "base_file": "${packages}/FileManager/FileManager.sublime-settings",
-                            "default": "// Your settings for FileManager. See the default file to see the different options. \n{\n\t$0\n}\n"
-                        }
+                        "children": [
+                            {
+                                "caption": "Settings",
+                                "command": "edit_settings",
+                                "args": {
+                                    "base_file": "${packages}/FileManager/FileManager.sublime-settings",
+                                    "default": "// Your settings for FileManager. See the default file to see the different options. \n{\n\t$0\n}\n"
+                                }
+                            },
+                            {
+                                "caption": "Key Bindings",
+                                "command": "edit_settings",
+                                "args": {
+                                    "base_file": "${packages}/FileManager/Example.sublime-keymap",
+                                    "user_file": "${packages}/User/Default ($platform).sublime-keymap",
+                                    "default": "[\n\t$0\n]\n"
+                                }
+                            }
+                        ]
                     }
                 ]
             }

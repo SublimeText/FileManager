@@ -121,7 +121,7 @@ on [the community powered unofficial documentation][undocs-snippet]
 
 ## Real example
 
-For example, if you run the `fm_create` command (<kbd>alt+n</kbd>):
+For example, if you run the `fm_create` command (`File Manager: New File`):
 
 ```
 $packages/FileManager/FMcommands
