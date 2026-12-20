@@ -32,15 +32,7 @@
         }
     },
     {
-        "caption": "Rename…",
-        "mnemonic": "R",
-        "command": "fm_rename_path",
-        "args": {
-            "paths": []
-        }
-    },
-    {
-        "caption": "Move…",
+        "caption": "Move",
         "command": "fm_move",
         "mnemonic": "M",
         "args": {

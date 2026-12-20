@@ -1,5 +1,4 @@
 import sublime_plugin
-from Default.side_bar import RenamePathCommand
 
 
 class NewFileAtCommand(sublime_plugin.WindowCommand):
@@ -23,11 +22,6 @@ class DeleteFolderCommand(sublime_plugin.WindowCommand):
         return False
 
     def is_enabled(self):
-        return False
-
-
-class RenamePathCommand(RenamePathCommand):
-    def is_visible(self):
         return False
 
 
